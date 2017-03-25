@@ -1,55 +1,62 @@
+# GSoC proposal: Implementation of circular statistics
+## Abstract
 The goal of the project is to implement circular statistics functionality
-in scipy.stats.
-
-
-
-Motivation:
+in scipy.stats. Circular stats is an important particular case of mathematical statistisc. It is widely used in astronomy, biology and other fields of sciense. Despite of this, existing in scipy.stats functionality for it is insufficient.
 
 There exist several Python packages related to this theme, but most of them
 has some shortcomings. Also, it will be very conveniently to have this
 functionality in SciPy. It will simplify users work because they will not
 have to search and install other packages.
 
+## Overview of existing toolboxes:
+* 
 
+## Circular statistics specificity:
+* One of the most significant characteristics of distribution is pdf. In circular statistics it defined as a function that satisfies the next properties ...
+* Wrapping. Wrapped disribution is ... . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions
 
-What will be done:
-
-
-
-Base class rv_circular that will provide infrastructure for distributions
+## Planned functionality:
+1) Base class rv_circular that will provide infrastructure for distributions
 characteristics. List of supposed characteristics:
 
-pdf, cdf, moments, mean, dispersion, standard deviation, percentiles,
-median, entropy, kurtosis, skewness.
+* pdf - probability density function,
+* cdf - cumulative distribution function,
+* moments,
+* mean,
+* dispersion,
+* standard deviation,
+* percentiles,
+* median,
+* entropy,
+* kurtosis,
+* skewness.
 
 
 
-Derived classes for distributions. Methods for calculating values of
+2) Derived classes for distributions. Methods for calculating values of
 characteristics can be redefined in this classes. List of supposed
 distributions:
 
-Uniform distribution,
+* Uniform distribution,
 
-Triangular distribution,
+* Triangular distribution,
 
-Cardioid distribution,
+* Cardioid distribution,
 
-Wrapped distributions: Cauchy, Normal, Von Mises.
+* Wrapped distributions: Cauchy, Normal, Von Mises.
 
 
 
-Functions for statistical tests:
+3) Functions for statistical tests:
 
-Tests of uniformity and Goodness-of-Fit.
+* Tests of uniformity and Goodness-of-Fit.
 
-Tests related to Von Mises distribution: tests for mean and concentration
+* Tests related to Von Mises distribution: tests for mean and concentration
 parameters, multi-sample tests.
 
-Some non-parametric tests.
+* Some non-parametric tests.
 
-
-
-I have developed a little “demo-version” of circular stats toolbox:
+This is a little prototype of future functionality:
 
 https://github.com/yakovlevvs/Circular-Statistics
 
@@ -58,7 +65,7 @@ vision of how it will be arranged.
 
 
 
-Approximate timeline:
+## Approximate timeline:
 
 April: Reading books, understanding related mathematics;
 
@@ -71,7 +78,7 @@ July, 10 – August, 20: Implementing statistical tests and point estimations;
 
 
 
-Related literature:
+## Related literature:
 
 Kanti V. Mardia, Peter E. Jupp: Directional statistics, 2000.
 
