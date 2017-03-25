@@ -1,5 +1,3 @@
-# GSoC proposal: Implementation of circular statistics.
-
 The goal of the project is to implement circular statistics functionality
 in scipy.stats.
 
