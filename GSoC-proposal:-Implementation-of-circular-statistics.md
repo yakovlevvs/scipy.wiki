@@ -9,7 +9,9 @@ functionality in SciPy. It will simplify users work because they will not
 have to search and install other packages.
 
 ## Overview of existing toolboxes:
-* 
+* astropy.stats
+* https://github.com/circstat/pycircstat
+* http://josef-pkt.github.io/pages/packages/circularstats/circular.html
 
 ## Circular statistics specificity:
 * One of the most significant characteristics of distribution is pdf. In circular statistics it defined as a function that satisfies the next properties ...
