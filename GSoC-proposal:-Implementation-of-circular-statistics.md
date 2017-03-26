@@ -15,7 +15,8 @@ have to search and install other packages.
 
 ## Circular statistics specificity:
 * One of the most significant characteristics of distribution is pdf. In circular statistics it defined as a function that satisfies the next properties ...
-* Wrapping. Wrapped disribution is ... . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions
+* Wrapping. Wrapped disribution is a distribution with cdf satisfying the next condition:
+ . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions
 
 ## Planned functionality:
 1) Base class rv_circular that will provide infrastructure for distributions
