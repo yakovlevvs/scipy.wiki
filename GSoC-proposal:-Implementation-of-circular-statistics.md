@@ -14,9 +14,9 @@ have to search and install other packages.
 * http://josef-pkt.github.io/pages/packages/circularstats/circular.html
 
 ## Circular statistics specificity:
-* One of the most significant characteristics of distribution is pdf. In circular statistics it defined as a function that satisfies the next properties ...
+* One of the most significant characteristics of distribution is pdf. In circular statistics it is a periodic function: pdf(x+2*pi*k) = pdf(x)
 * Wrapping. Wrapped disribution is a distribution with cdf satisfying the next condition:
-![1](https://github.com/yakovlevvs/scipy/blob/f8f0ad9d69b8dfe877b77ae7853aa8530f4a9787/1.png) . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions
+![1](https://github.com/yakovlevvs/scipy/blob/f8f0ad9d69b8dfe877b77ae7853aa8530f4a9787/1.png) . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions.
 
 ## Planned functionality:
 1) Base class rv_circular that will provide infrastructure for distributions
