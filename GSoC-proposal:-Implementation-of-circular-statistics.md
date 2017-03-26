@@ -90,3 +90,8 @@ Kanti V. Mardia, Peter E. Jupp: Directional statistics, 2000.
 
 Jammalamadaka, S. Rao. Topics in circular statistics / S. Rao
 Jammalamadaka, A. SenGupta.
+
+## About me:
+Name: Vladislav Iakovlev
+E-mail: iavlaserg@gmail.com
+University: HSE, Moscow, Russia.
