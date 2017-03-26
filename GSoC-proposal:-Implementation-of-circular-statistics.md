@@ -62,7 +62,7 @@ parameters, multi-sample tests.
 
 * Some non-parametric tests.
 
-This is a little prototype of future functionality:
+This is a draft of future functionality:
 
 https://github.com/yakovlevvs/Circular-Statistics
 
