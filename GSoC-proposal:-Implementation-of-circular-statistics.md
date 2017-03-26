@@ -8,6 +8,8 @@ has some shortcomings. Also, it will be very conveniently to have this
 functionality in SciPy. It will simplify users work because they will not
 have to search and install other packages.
 
+Related issues: [#6644](https://github.com/scipy/scipy/issues/6644), [#4598](https://github.com/scipy/scipy/issues/4598)
+
 ## Overview of existing toolboxes:
 * astropy.stats
 * https://github.com/circstat/pycircstat
@@ -30,6 +32,7 @@ characteristics. List of supposed characteristics:
 * standard deviation,
 * percentiles,
 * median,
+* rvs
 * entropy,
 * kurtosis,
 * skewness.
