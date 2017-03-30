@@ -68,7 +68,7 @@ distributions:
 
 4) Functions for statistical tests:
 
-* Tests of uniformity and Goodness-of-Fit.
+* Tests of uniformity and Goodness-of-Fit: Rao's test, Rayleigh test, V test, Ajne test.
 
 * Tests related to Von Mises distribution: tests for mean and concentration
 parameters, multi-sample tests.
