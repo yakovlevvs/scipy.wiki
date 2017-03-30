@@ -24,9 +24,9 @@ have to search and install other packages.
 Related issues: [#6644](https://github.com/scipy/scipy/issues/6644), [#4598](https://github.com/scipy/scipy/issues/4598)
 
 ## Overview of existing toolboxes:
-* [astropy.stats](http://docs.astropy.org/en/stable/stats/index.html#module-astropy.stats)
 * https://github.com/circstat/pycircstat
 * http://josef-pkt.github.io/pages/packages/circularstats/circular.html
+* [astropy.stats](http://docs.astropy.org/en/stable/stats/index.html#module-astropy.stats)
 
 ## Circular statistics specificity:
 * One of the most significant characteristics of distribution is pdf. In circular statistics it is a periodic function: pdf(x+2*pi*k) = pdf(x)
