@@ -96,7 +96,7 @@ https://github.com/yakovlevvs/Circular-Statistics
 This period coincides with the examination session at my university.
 * Create documentation to all methods of `rv_circular`;
 ### Weeks 5-6 (June 27 - July 10)
-* Implement classes for distributions, documentation and tests;
+* Implement classes for distributions (listed above), documentation and tests;
 ### Weeks 7-8 (July 11 - July 24)
 * Implement infrastructure for frozen distributions;
 ### Weeks 9-10 (July 27 - August 7)
