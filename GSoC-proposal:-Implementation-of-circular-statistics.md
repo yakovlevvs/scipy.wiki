@@ -9,7 +9,7 @@ Phone: +79169411871
 
 ## About me:
 
-My name is Vladislav Iakovlev, I am a master student of Department of Applied Mathematics, HSE, Moscow, Russia. 
+My name is Vladislav Iakovlev, I am a master student of Department of Applied Mathematics, HSE, Moscow, Russia. I have experience in using Python to solve some problems in my scientific work. Also, I have knowledge of C, C++ and MATLAB.  
 
 
 ## Abstract
@@ -24,7 +24,7 @@ have to search and install other packages.
 Related issues: [#6644](https://github.com/scipy/scipy/issues/6644), [#4598](https://github.com/scipy/scipy/issues/4598)
 
 ## Overview of existing toolboxes:
-* astropy.stats
+* [astropy.stats](http://docs.astropy.org/en/stable/stats/index.html#module-astropy.stats)astropy.stats
 * https://github.com/circstat/pycircstat
 * http://josef-pkt.github.io/pages/packages/circularstats/circular.html
 
@@ -64,9 +64,9 @@ distributions:
 
 * Wrapped distributions: Cauchy, Normal, Von Mises, exponential, assymetric Laplase.
 
+3) Infrastrusture for frozen distributions.
 
-
-3) Functions for statistical tests:
+4) Functions for statistical tests:
 
 * Tests of uniformity and Goodness-of-Fit.
 
