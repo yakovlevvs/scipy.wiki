@@ -17,7 +17,7 @@ The goal of the project is to implement circular statistics functionality
 in scipy.stats. Circular stats is an important particular case of mathematical statistisc. It is widely used in astronomy, biology and other fields of sciense. Despite of this, existing in scipy.stats functionality for it is insufficient.
 
 There exist several Python packages related to this theme, but most of them
-has some shortcomings. Also, it will be very conveniently to have this
+are translations of other toolboxes or are private. Also, it will be very conveniently to have this
 functionality in SciPy. It will simplify users work because they will not
 have to search and install other packages.
 
