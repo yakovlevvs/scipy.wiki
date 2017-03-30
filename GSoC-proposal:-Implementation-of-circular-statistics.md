@@ -1,4 +1,17 @@
 # GSoC proposal: Implementation of circular statistics
+## Contact information:
+
+Name: Vladislav Iakovlev
+
+E-mail: iavlaserg@gmail.com
+
+Phone: +79169411871
+
+## About me:
+
+My name is Vladislav Iakovlev, I am a master student of Department of Applied Mathematics, HSE, Moscow, Russia. 
+
+
 ## Abstract
 The goal of the project is to implement circular statistics functionality
 in scipy.stats. Circular stats is an important particular case of mathematical statistisc. It is widely used in astronomy, biology and other fields of sciense. Despite of this, existing in scipy.stats functionality for it is insufficient.
@@ -32,7 +45,7 @@ characteristics. List of supposed characteristics:
 * standard deviation,
 * percentiles,
 * median,
-* rvs
+* rvs,
 * entropy,
 * kurtosis,
 * skewness.
@@ -49,7 +62,7 @@ distributions:
 
 * Cardioid distribution,
 
-* Wrapped distributions: Cauchy, Normal, Von Mises.
+* Wrapped distributions: Cauchy, Normal, Von Mises, exponential, assymetric Laplase.
 
 
 
@@ -60,28 +73,36 @@ distributions:
 * Tests related to Von Mises distribution: tests for mean and concentration
 parameters, multi-sample tests.
 
-* Some non-parametric tests.
 
-This is a draft of future functionality:
+This is a short draft of the future functionality:
 
 https://github.com/yakovlevvs/Circular-Statistics
 
-It is very raw and will be rewritten; I created this just to demonstrate my
-vision of how it will be arranged.
 
 
 
-## Approximate timeline:
+## Timeline:
 
-April: Reading books, understanding related mathematics;
-
-May – June, 20: Implementing rv_circular class, documentation and tests for
-it;
-
-June, 20 – July, 10: Implementing distribution classes;
-
-July, 10 – August, 20: Implementing statistical tests and point estimations;
-
+### Community bonding period (May 05 - May 29):
+* Reading of literature on circular statistics;
+* Discussion with the mentors about implementation details;
+### Week 1 (May 30 - June 05)
+* Implement initiation method in `rv_circular` class;
+* Create basic documentation for it;
+### Weeks 2-3 (June 06 - June 19)
+* Implement methods of `rv_circular`: `pdf`, `cdf`, ... (listed above);
+* Testing of these methods;
+### Week 4 (June 20 - June 26)
+This period coincides with the examination session at my university.
+* Create documentation to all methods of `rv_circular`;
+### Weeks 5-6 (June 27 - July 10)
+* Implement classes for distributions, documentation and tests;
+### Weeks 7-8 (July 11 - July 24)
+* Implement infrastructure for frozen distributions;
+### Weeks 9-10 (July 27 - August 7)
+* Implement one-sampled statistical tests, unit-test and documentation for it;
+### Weeks 11-12 (August 8 - August 21)
+* Implement multi-sampled statistical tests, unit-test and documentation for it;
 
 
 ## Related literature:
@@ -90,11 +111,3 @@ Kanti V. Mardia, Peter E. Jupp: Directional statistics, 2000.
 
 Jammalamadaka, S. Rao. Topics in circular statistics / S. Rao
 Jammalamadaka, A. SenGupta.
-
-## About me:
-
-Name: Vladislav Iakovlev
-
-E-mail: iavlaserg@gmail.com
-
-University: HSE, Moscow, Russia.
