@@ -14,7 +14,7 @@ My name is Vladislav Iakovlev, I am a master student of Department of Applied Ma
 
 ## Abstract
 The goal of the project is to implement circular statistics functionality
-in scipy.stats. Circular stats is an important particular case of mathematical statistisc. It is widely used in astronomy, biology and other fields of sciense. Despite of this, existing in scipy.stats functionality for it is insufficient.
+in scipy.stats. This will be a subpackage `scipy.stats.circular`. Circular stats is an important particular case of mathematical statistisc. It is widely used in astronomy, biology and other fields of science. Despite of this, existing in `scipy.stats` functionality for it is insufficient.
 
 There exist several Python packages related to this theme, but most of them
 are translations of other toolboxes or are private. Also, it will be very conveniently to have this
@@ -29,15 +29,18 @@ Related issues: [#6644](https://github.com/scipy/scipy/issues/6644), [#4598](htt
 * [astropy.stats](http://docs.astropy.org/en/stable/stats/index.html#module-astropy.stats)
 
 ## Circular statistics specificity:
-* One of the most significant characteristics of distribution is pdf. In circular statistics it is a periodic function: pdf(x+2*pi*k) = pdf(x)
+* The most significant characteristics of every distribution are `pdf` (probability density function) and `cdf` (cumulative distribution function). In circular statistics it satisfy the next special conditions: 
+
+pdf(x+2*pi*k) = pdf(x)
+
+cdf(x+2*pi)-cdf(x) = 1
 * Wrapping. Wrapped disribution is a distribution with cdf satisfying the next condition:
 ![1](https://github.com/yakovlevvs/scipy/blob/f8f0ad9d69b8dfe877b77ae7853aa8530f4a9787/1.png) . The question about methods of summation is now open. I am looking for any assymptotic methods for known distributions.
 
-## Planned functionality:
-1) Base class rv_circular that will provide infrastructure for distributions
-characteristics. List of supposed characteristics:
-
-* pdf - probability density function,
+## Structure of package:
+1) Base class `rv_circular`. This is an analogous to other rv_* class that provide infrastructure for distribution
+characteristics. This class contains the following methods:
+`__init__`, `pdf`, `_pdf`, `cdf`, `_cdf`,  
 * cdf - cumulative distribution function,
 * moments,
 * mean,
